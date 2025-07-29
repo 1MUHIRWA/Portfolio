@@ -6,12 +6,7 @@ const Hero = () => {
   const [displayText, setDisplayText] = useState("");
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
 
-  const texts = [
-    "Full-Stack Developer",
-    "DevOps Engineer",
-    "Problem Solver",
-    "Creative Thinker",
-  ];
+  const texts = ["Frontend Developer", "Backend Developer", "DevOps Engineer"];
 
   // Mouse movement effect
   useEffect(() => {
@@ -26,7 +21,7 @@ const Hero = () => {
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentText((prev) => (prev + 1) % texts.length);
-    }, 3000);
+    }, 4000);
     return () => clearInterval(interval);
   }, [texts.length]);
 
@@ -116,8 +111,8 @@ const Hero = () => {
 
           {/* Name with enhanced animation */}
           <h1
-            className="text-5xl md:text-7xl font-bold mb-6 animate-slide-up"
-            style={{ animationDelay: "0.4s", animationFillMode: "forwards" }}
+            className="text-5xl md:text-6xl font-bold mb-6 animate-slide-up"
+            style={{ animationDelay: "0.3s", animationFillMode: "forwards" }}
           >
             <span className="gradient-text hover:scale-105 transition-transform duration-300 inline-block">
               Alex Kagame
@@ -143,9 +138,9 @@ const Hero = () => {
             className="text-lg md:text-xl text-secondary-600 dark:text-secondary-400 mb-8 max-w-2xl mx-auto leading-relaxed animate-fade-in"
             style={{ animationDelay: "0.8s", animationFillMode: "forwards" }}
           >
-            Passionate about creating beautiful, functional, and user-centered
-            digital experiences. I love turning complex problems into simple,
-            beautiful solutions.
+            I’m passionate about building clean, intuitive, and user-focused web
+            experiences. I enjoy breaking down complex challenges and delivering
+            elegant, scalable solutions that add real value
           </p>
 
           {/* Enhanced CTA Buttons with hover effects */}
