@@ -55,8 +55,8 @@ const Contact = () => {
         </svg>
       ),
       title: "Email",
-      value: "hello@example.com",
-      link: "mailto:hello@example.com",
+      value: "kagame8732@gmail.com",
+      link: "mailto:kagame8732@gmail.com",
     },
     {
       icon: (
@@ -81,7 +81,7 @@ const Contact = () => {
         </svg>
       ),
       title: "Location",
-      value: "San Francisco, CA",
+      value: "Kigali, Rwanda",
       link: null,
     },
     {
@@ -171,7 +171,7 @@ const Contact = () => {
               </h4>
               <div className="flex space-x-4">
                 <a
-                  href="https://github.com"
+                  href="https://github.com/kagame8732"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 bg-secondary-200 dark:bg-secondary-700 rounded-lg flex items-center justify-center text-secondary-700 dark:text-secondary-300 hover:bg-primary-600 hover:text-white transition-colors duration-200"
@@ -185,7 +185,7 @@ const Contact = () => {
                   </svg>
                 </a>
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/alex-kagame-097096132/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 bg-secondary-200 dark:bg-secondary-700 rounded-lg flex items-center justify-center text-secondary-700 dark:text-secondary-300 hover:bg-primary-600 hover:text-white transition-colors duration-200"
@@ -199,7 +199,7 @@ const Contact = () => {
                   </svg>
                 </a>
                 <a
-                  href="https://twitter.com"
+                  href="https://x.com/kagamealex"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 bg-secondary-200 dark:bg-secondary-700 rounded-lg flex items-center justify-center text-secondary-700 dark:text-secondary-300 hover:bg-primary-600 hover:text-white transition-colors duration-200"

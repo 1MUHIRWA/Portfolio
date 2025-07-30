@@ -15,7 +15,7 @@ const Footer = () => {
               </p>
               <div className="flex space-x-4">
                 <a
-                  href="https://github.com"
+                  href="https://github.com/kagame8732"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-secondary-400 hover:text-white transition-colors duration-200"
@@ -29,7 +29,7 @@ const Footer = () => {
                   </svg>
                 </a>
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/alex-kagame-097096132/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-secondary-400 hover:text-white transition-colors duration-200"
@@ -43,7 +43,7 @@ const Footer = () => {
                   </svg>
                 </a>
                 <a
-                  href="https://twitter.com"
+                  href="https://x.com/kagamealex"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-secondary-400 hover:text-white transition-colors duration-200"
@@ -133,10 +133,10 @@ const Footer = () => {
                     />
                   </svg>
                   <a
-                    href="mailto:hello@example.com"
+                    href="mailto:kagame8732@gmail.com"
                     className="text-secondary-400 hover:text-white transition-colors duration-200"
                   >
-                    hello@example.com
+                    kagame8732@gmail.com
                   </a>
                 </div>
                 <div className="flex items-center space-x-3">
@@ -159,7 +159,7 @@ const Footer = () => {
                       d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
                     />
                   </svg>
-                  <span className="text-secondary-400">San Francisco, CA</span>
+                  <span className="text-secondary-400">Kigali, Rwanda</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <svg
@@ -188,7 +188,7 @@ const Footer = () => {
         <div className="border-t border-secondary-800 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-secondary-400 text-sm">
-              © {currentYear} Your Name. All rights reserved.
+              © {currentYear} Alex Kagame. All rights reserved.
             </p>
             <div className="flex space-x-6 text-sm">
               <a

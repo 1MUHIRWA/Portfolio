@@ -1,43 +1,86 @@
 const Experience = () => {
   const experiences = [
     {
-      company: "Tech Company Inc.",
-      position: "Senior Full-Stack Developer",
-      period: "2022 - Present",
-      description:
-        "Leading development of scalable web applications using React, Node.js, and cloud technologies. Mentoring junior developers and implementing best practices.",
-      achievements: [
-        "Led a team of 5 developers to deliver a major e-commerce platform",
-        "Improved application performance by 40% through optimization",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
+      company: "AC Group",
+      position: "Devops Engineer",
+      period: "02/2024 - Present",
+      Responsibilities: [
+        "Setting up the CI/CD pipeline using tools like GitHub Actions, Docker, and Kubernetes for smoother deployments",
+        "To configure Prometheus and Grafana dashboards to monitor service health,latency, and error rates, with alerting integrated into Slack",
+        "To Configure ingress controllers (NGINX, Traefik) and TLS termination in Kubernetes clusters to manage external access and improve security posture.",
       ],
-      technologies: ["React", "Node.js", "AWS", "Docker", "PostgreSQL"],
+      technologies: [
+        "Linux",
+        "Docker",
+        "Shell",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Grafana",
+        "AWS",
+      ],
     },
     {
-      company: "StartupXYZ",
+      company: "Cars in Rwanda",
+      position: "Backend Developer",
+      period: "06/2024 - 04/2025",
+      Responsibilities: [
+        "Design and maintain RESTful APIs and microservices, integrating them with front-end interfaces to support complex business logic.",
+        "Write and maintain comprehensive unit, integration, and end-to-end tests to guarantee the reliability, scalability, and quality of applications.",
+        "Build server-side logic and databases using Node.js or NestJS, integrating with front-end components.",
+        "Fixing bugs and testing for usability and performance.",
+      ],
+      technologies: ["NestJS", "TypeORM", "PostgreSQL", "Redis", "Typescript"],
+    },
+    {
+      company: "Andela",
+      position: "Software Engineer",
+      period: "01/2023 - 12/2023",
+      Responsibilities: [
+        "Develop interactive and responsive user interfaces for web applications",
+        "I collaborated with a remote and distributed team to develop the company's internal product",
+        "Designed the database structure, deployment pipeline, and the core fundamental structure of the e-commerce platform.",
+        "Collaborated with teammates in daily meetings, contributing ideas during sprint planning on the implementation of new features",
+      ],
+      technologies: [
+        "HTML/CSS",
+        "ReactJS",
+        "Redux",
+        "Typescript",
+        "TailwindCSS",
+        " NodeJS",
+        "PostgreSQL",
+        "MongoDB",
+        "GitHub",
+        "Docker",
+        "SequelizeORM",
+        "QraphQL",
+      ],
+    },
+    {
+      company: "HviewTech",
       position: "Frontend Developer",
-      period: "2021 - 2022",
-      description:
-        "Developed responsive user interfaces and implemented modern web technologies to enhance user experience.",
-      achievements: [
-        "Built responsive dashboard with real-time data visualization",
-        "Reduced bundle size by 30% through code optimization",
-        "Implemented accessibility features improving WCAG compliance",
+      period: "12/2022 - 12/2023",
+      Responsibilities: [
+        "Coordinating and overseeing the progression of software development processes.",
+        "Creating tools that improve site interaction regardless of the browser",
+        "Adhering to and implementing SEO best practices",
+        "Improve and optimize the performance of clients' web applications",
       ],
-      technologies: ["React", "TypeScript", "Tailwind CSS", "Redux", "Jest"],
-    },
-    {
-      company: "Digital Agency",
-      position: "Junior Developer",
-      period: "2020 - 2021",
-      description:
-        "Collaborated with design and development teams to create engaging web experiences for various clients.",
-      achievements: [
-        "Developed 15+ client websites with modern design principles",
-        "Collaborated with designers to implement pixel-perfect designs",
-        "Maintained 100% client satisfaction rate",
+      technologies: [
+        "HTML/CSS",
+        "ReactJS",
+        "Redux",
+        "Typescript",
+        "TailwindCSS",
+        " NodeJS",
+        "PostgreSQL",
+        "MongoDB",
+        "GitHub",
+        "Docker",
+        "SequelizeORM",
+        "QraphQL",
       ],
-      technologies: ["JavaScript", "HTML/CSS", "WordPress", "PHP", "MySQL"],
     },
   ];
 
@@ -94,17 +137,13 @@ const Experience = () => {
                       {experience.company}
                     </h4>
 
-                    <p className="text-secondary-600 dark:text-secondary-400 mb-4 leading-relaxed">
-                      {experience.description}
-                    </p>
-
-                    {/* Achievements */}
+                    {/* Responsibilities */}
                     <div className="mb-4">
                       <h5 className="text-sm font-semibold text-secondary-700 dark:text-secondary-300 mb-2">
-                        Key Achievements:
+                        Responsibilities:
                       </h5>
                       <ul className="space-y-1">
-                        {experience.achievements.map(
+                        {experience.Responsibilities.map(
                           (achievement, achievementIndex) => (
                             <li
                               key={achievementIndex}
@@ -151,36 +190,13 @@ const Experience = () => {
                   Bachelor of Computer Science
                 </h4>
                 <span className="text-sm text-primary-600 dark:text-primary-400 font-medium bg-primary-100 dark:bg-primary-900 px-3 py-1 rounded-full">
-                  2016 - 2020
+                  2014 - 2018
                 </span>
               </div>
 
               <h5 className="text-lg font-semibold text-secondary-700 dark:text-secondary-300 mb-3">
-                University of Technology
+                Kigali independent University
               </h5>
-
-              <p className="text-secondary-600 dark:text-secondary-400 mb-4">
-                Graduated with honors. Specialized in software engineering and
-                web development. Completed capstone project on modern web
-                application architecture.
-              </p>
-
-              <div className="flex flex-wrap gap-2">
-                {[
-                  "Software Engineering",
-                  "Web Development",
-                  "Database Design",
-                  "Algorithms",
-                  "Data Structures",
-                ].map((subject, index) => (
-                  <span
-                    key={index}
-                    className="text-xs bg-secondary-100 dark:bg-secondary-700 text-secondary-700 dark:text-secondary-300 px-2 py-1 rounded"
-                  >
-                    {subject}
-                  </span>
-                ))}
-              </div>
             </div>
           </div>
         </div>
