@@ -3,34 +3,39 @@ const Skills = () => {
     {
       category: "Frontend Development",
       skills: [
-        { name: "React.js", level: 90 },
-        { name: "TypeScript", level: 85 },
-        { name: "JavaScript", level: 95 },
-        { name: "HTML/CSS", level: 90 },
-        { name: "Tailwind CSS", level: 88 },
-        { name: "Next.js", level: 80 },
+        { name: "HTML/CSS" },
+        { name: "JavaScript" },
+        { name: "ReactJS" },
+        { name: "NextJS" },
+        { name: "TypeScript" },
+        { name: "TailwindCSS" },
+        { name: "Material UI" },
       ],
     },
     {
       category: "Backend Development",
       skills: [
-        { name: "Node.js", level: 85 },
-        { name: "Express.js", level: 80 },
-        { name: "Python", level: 75 },
-        { name: "PostgreSQL", level: 70 },
-        { name: "MongoDB", level: 75 },
-        { name: "REST APIs", level: 85 },
+        { name: "NodeJS/Express" },
+        { name: "NestJS" },
+        { name: "QraphQL" },
+        { name: "PostgreSQL" },
+        { name: "MongoDB" },
+        { name: "Redis" },
+        { name: "SQL" },
       ],
     },
     {
       category: "Tools & Technologies",
       skills: [
-        { name: "Git/GitHub", level: 90 },
-        { name: "Docker", level: 70 },
-        { name: "AWS", level: 65 },
-        { name: "Figma", level: 75 },
-        { name: "VS Code", level: 95 },
-        { name: "Postman", level: 80 },
+        { name: "Git/GitHub" },
+        { name: "Docker" },
+        { name: "AWS" },
+        { name: "Linux" },
+        { name: "Shell" },
+        { name: "Kubernetes" },
+        { name: "Grafana" },
+        { name: "Terraform" },
+        { name: "Postman" },
       ],
     },
   ];
@@ -55,23 +60,23 @@ const Skills = () => {
                 {category.category}
               </h3>
 
-              <div className="space-y-4">
+              <div className="space-y-4 ">
                 {category.skills.map((skill, skillIndex) => (
                   <div key={skillIndex}>
                     <div className="flex justify-between items-center mb-2">
                       <span className="text-sm font-medium text-secondary-700 dark:text-secondary-300">
                         {skill.name}
                       </span>
-                      <span className="text-sm text-primary-600 dark:text-primary-400 font-medium">
+                      {/* <span className="text-sm text-primary-600 dark:text-primary-400 font-medium">
                         {skill.level}%
-                      </span>
+                      </span> */}
                     </div>
-                    <div className="w-full bg-secondary-200 dark:bg-secondary-700 rounded-full h-2">
+                    {/* <div className="w-full bg-secondary-200 dark:bg-secondary-700 rounded-full h-2">
                       <div
                         className="bg-gradient-to-r from-primary-500 to-purple-500 h-2 rounded-full transition-all duration-1000 ease-out"
                         style={{ width: `${skill.level}%` }}
                       ></div>
-                    </div>
+                    </div> */}
                   </div>
                 ))}
               </div>
@@ -96,7 +101,6 @@ const Skills = () => {
               "Responsive Design",
               "Progressive Web Apps",
               "Microservices",
-              "GraphQL",
               "Redux",
               "Jest",
             ].map((skill, index) => (
@@ -123,7 +127,7 @@ const Skills = () => {
               latest technologies.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
-              {["Rust", "WebAssembly", "Machine Learning", "Blockchain"].map(
+              {["Rust", "AI", "Machine Learning", "Blockchain"].map(
                 (tech, index) => (
                   <span
                     key={index}
