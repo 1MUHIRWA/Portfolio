@@ -10,6 +10,14 @@ import {
   FaAws,
   FaLinux,
   FaGithub,
+  FaRocket,
+  FaBrain,
+  FaMobile,
+  FaServer,
+  FaCode,
+  FaSync,
+  FaTachometerAlt,
+  FaUniversalAccess,
 } from "react-icons/fa";
 import {
   SiNextdotjs,
@@ -26,6 +34,11 @@ import {
   SiMongodb,
   SiPostgresql,
   SiMaterialdesign,
+  SiJest,
+  SiRedux,
+  SiRust,
+  SiHiveBlockchain,
+  SiOpenai,
 } from "react-icons/si";
 
 const Skills = () => {
@@ -165,25 +178,48 @@ const Skills = () => {
 
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
             {[
-              "Agile/Scrum",
-              "CI/CD",
-              "Testing",
-              "Performance",
-              "SEO",
-              "Accessibility",
-              "Responsive Design",
-              "Progressive Web Apps",
-              "Microservices",
-              "Redux",
-              "Jest",
+              {
+                name: "Agile/Scrum",
+                icon: <FaRocket className="text-green-500" />,
+              },
+              {
+                name: "CI/CD",
+                icon: <FaSync className="text-blue-500" />,
+              },
+              { name: "Testing", icon: <SiJest className="text-red-500" /> },
+              {
+                name: "Performance",
+                icon: <FaTachometerAlt className="text-purple-500" />,
+              },
+              { name: "SEO", icon: <FaCode className="text-orange-500" /> },
+              {
+                name: "Accessibility",
+                icon: <FaUniversalAccess className="text-blue-600" />,
+              },
+              {
+                name: "Responsive Design",
+                icon: <FaMobile className="text-green-600" />,
+              },
+              {
+                name: "Progressive Web Apps",
+                icon: <FaRocket className="text-purple-600" />,
+              },
+              {
+                name: "Microservices",
+                icon: <FaServer className="text-gray-600" />,
+              },
+              { name: "Redux", icon: <SiRedux className="text-purple-500" /> },
             ].map((skill, index) => (
               <div
                 key={index}
                 className="bg-secondary-100 dark:bg-secondary-700 rounded-lg px-4 py-3 text-center hover:bg-secondary-200 dark:hover:bg-secondary-600 transition-colors duration-200"
               >
-                <span className="text-sm font-medium text-secondary-700 dark:text-secondary-300">
-                  {skill}
-                </span>
+                <div className="flex flex-col items-center gap-2">
+                  <div className="text-xl">{skill.icon}</div>
+                  <span className="text-sm font-medium text-secondary-700 dark:text-secondary-300">
+                    {skill.name}
+                  </span>
+                </div>
               </div>
             ))}
           </div>
@@ -200,16 +236,29 @@ const Skills = () => {
               latest technologies.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
-              {["Rust", "AI", "Machine Learning", "Blockchain"].map(
-                (tech, index) => (
-                  <span
-                    key={index}
-                    className="bg-primary-100 dark:bg-primary-900 text-primary-700 dark:text-primary-300 px-3 py-1 rounded-full text-sm font-medium"
-                  >
-                    {tech}
-                  </span>
-                )
-              )}
+              {[
+                { name: "Rust", icon: <SiRust className="text-orange-500" /> },
+                {
+                  name: "AI",
+                  icon: <SiOpenai className="text-purple-500" />,
+                },
+                {
+                  name: "Machine Learning",
+                  icon: <FaBrain className="text-blue-500" />,
+                },
+                {
+                  name: "Blockchain",
+                  icon: <SiHiveBlockchain className="text-green-500" />,
+                },
+              ].map((tech, index) => (
+                <div
+                  key={index}
+                  className="bg-primary-100 dark:bg-primary-900 text-primary-700 dark:text-primary-300 px-4 py-2 rounded-full text-sm font-medium flex items-center gap-2"
+                >
+                  <div className="text-lg">{tech.icon}</div>
+                  <span>{tech.name}</span>
+                </div>
+              ))}
             </div>
           </div>
         </div>
