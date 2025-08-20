@@ -6,7 +6,7 @@ const Hero = () => {
   const [displayText, setDisplayText] = useState("");
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
 
-  const texts = ["Frontend Developer", "Backend Developer", "DevOps Engineer"];
+  const texts = ["Software Engineer", "DevOps Engineer"];
 
   // Mouse movement effect
   useEffect(() => {

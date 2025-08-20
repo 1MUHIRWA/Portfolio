@@ -47,13 +47,7 @@ const About = () => {
               <div className="flex items-center space-x-3">
                 <div className="w-2 h-2 bg-primary-500 rounded-full"></div>
                 <span className="text-secondary-700 dark:text-secondary-300">
-                  Frontend Developer
-                </span>
-              </div>
-              <div className="flex items-center space-x-3">
-                <div className="w-2 h-2 bg-primary-500 rounded-full"></div>
-                <span className="text-secondary-700 dark:text-secondary-300">
-                  Backend Developer
+                  Software Engineer
                 </span>
               </div>
               <div className="flex items-center space-x-3">
