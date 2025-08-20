@@ -27,14 +27,14 @@ const Contact = () => {
     await new Promise((resolve) => setTimeout(resolve, 1000));
 
     // Here you would typically send the form data to your backend
-    console.log("Form submitted:", formData);
+    // console.log("Form submitted:", formData);
 
     // Reset form
     setFormData({ name: "", email: "", subject: "", message: "" });
     setIsSubmitting(false);
 
     // Show success message (you could add a toast notification here)
-    alert("Thank you for your message! I will get back to you soon.");
+    // alert("Thank you for your message! I will get back to you soon.");
   };
 
   const contactInfo = [
@@ -57,6 +57,26 @@ const Contact = () => {
       title: "Email",
       value: "kagame8732@gmail.com",
       link: "mailto:kagame8732@gmail.com",
+    },
+    {
+      icon: (
+        <svg
+          className="w-6 h-6"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            strokeWidth={2}
+            d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+          />
+        </svg>
+      ),
+      title: "Phone",
+      value: "+250 783 743 221",
+      link: "tel:+250783743221",
     },
     {
       icon: (
