@@ -9,11 +9,10 @@ const Projects = () => {
       title: "E-Commerce Platform",
       description:
         "A full-stack e-commerce solution with payment integration, user authentication, and admin dashboard.",
-      image:
-        "https://via.placeholder.com/400x250/3B82F6/FFFFFF?text=E-Commerce",
+      image: "https://www.servcorp.co.uk/media/34561/e-commerce-img.jpeg",
       category: "fullstack",
       technologies: ["React", "Node.js", "MongoDB", "Stripe", "AWS"],
-      liveUrl: "https://example.com",
+      liveUrl: "https://e-comm-team-brogrammers-fn.vercel.app/",
       githubUrl: "https://github.com",
       featured: true,
     },
@@ -22,7 +21,8 @@ const Projects = () => {
       title: "Task Management App",
       description:
         "A collaborative task management application with real-time updates and team collaboration features.",
-      image: "https://via.placeholder.com/400x250/8B5CF6/FFFFFF?text=Task+App",
+      image:
+        "https://www.wimi-teamwork.com/static/medias/logiciels-gestion-des-taches-1280x640-1.png",
       category: "frontend",
       technologies: ["React", "TypeScript", "Firebase", "Tailwind CSS"],
       liveUrl: "https://example.com",
@@ -35,7 +35,7 @@ const Projects = () => {
       description:
         "A weather application with location-based forecasts and interactive weather maps.",
       image:
-        "https://via.placeholder.com/400x250/10B981/FFFFFF?text=Weather+App",
+        "https://images.ctfassets.net/fevtq3bap7tj/3CIJCKqKacWa0yWmAiosEQ/87d4c3dbb59baf7fe6c356a506f1a424/Weather_dashboard_2x.png",
       category: "frontend",
       technologies: ["React", "OpenWeather API", "Chart.js", "CSS3"],
       liveUrl: "https://example.com",
@@ -60,7 +60,7 @@ const Projects = () => {
       title: "Portfolio Website",
       description:
         "A modern, responsive portfolio website built with React and Tailwind CSS.",
-      image: "https://via.placeholder.com/400x250/EF4444/FFFFFF?text=Portfolio",
+      image: "https://kalex-portfolio.vercel.app/",
       category: "frontend",
       technologies: ["React", "TypeScript", "Tailwind CSS", "Vite"],
       liveUrl: "https://example.com",
