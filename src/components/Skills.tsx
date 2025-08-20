@@ -1,41 +1,111 @@
+import {
+  FaHtml5,
+  FaCss3Alt,
+  FaJs,
+  FaReact,
+  FaNodeJs,
+  FaDatabase,
+  FaGitAlt,
+  FaDocker,
+  FaAws,
+  FaLinux,
+  FaGithub,
+} from "react-icons/fa";
+import {
+  SiNextdotjs,
+  SiTypescript,
+  SiTailwindcss,
+  SiNestjs,
+  SiGraphql,
+  SiShell,
+  SiKubernetes,
+  SiTerraform,
+  SiPostman,
+  SiGrafana,
+  SiRedis,
+  SiMongodb,
+  SiPostgresql,
+  SiMaterialdesign,
+} from "react-icons/si";
+
 const Skills = () => {
   const skillCategories = [
     {
       category: "Frontend Development",
       skills: [
-        { name: "HTML/CSS" },
-        { name: "JavaScript" },
-        { name: "ReactJS" },
-        { name: "NextJS" },
-        { name: "TypeScript" },
-        { name: "TailwindCSS" },
-        { name: "Material UI" },
+        {
+          name: "HTML/CSS",
+          icon: (
+            <div className="flex gap-2">
+              <FaHtml5 className="text-orange-500" />
+              <FaCss3Alt className="text-blue-500" />
+            </div>
+          ),
+        },
+        { name: "JavaScript", icon: <FaJs className="text-yellow-400" /> },
+        { name: "ReactJS", icon: <FaReact className="text-blue-400" /> },
+        {
+          name: "NextJS",
+          icon: <SiNextdotjs className="text-black dark:text-white" />,
+        },
+        {
+          name: "TypeScript",
+          icon: <SiTypescript className="text-blue-600" />,
+        },
+        {
+          name: "TailwindCSS",
+          icon: <SiTailwindcss className="text-cyan-500" />,
+        },
+        {
+          name: "Material UI",
+          icon: <SiMaterialdesign className="text-blue-600" />,
+        },
       ],
     },
     {
       category: "Backend Development",
       skills: [
-        { name: "NodeJS/Express" },
-        { name: "NestJS" },
-        { name: "QraphQL" },
-        { name: "PostgreSQL" },
-        { name: "MongoDB" },
-        { name: "Redis" },
-        { name: "SQL" },
+        {
+          name: "NodeJS/Express",
+          icon: <FaNodeJs className="text-green-600" />,
+        },
+        { name: "NestJS", icon: <SiNestjs className="text-red-600" /> },
+        { name: "QraphQL", icon: <SiGraphql className="text-pink-600" /> },
+        {
+          name: "PostgreSQL",
+          icon: <SiPostgresql className="text-blue-700" />,
+        },
+        { name: "MongoDB", icon: <SiMongodb className="text-green-500" /> },
+        { name: "Redis", icon: <SiRedis className="text-red-500" /> },
+        { name: "SQL", icon: <FaDatabase className="text-blue-500" /> },
       ],
     },
     {
       category: "Tools & Technologies",
       skills: [
-        { name: "Git/GitHub" },
-        { name: "Docker" },
-        { name: "AWS" },
-        { name: "Linux" },
-        { name: "Shell" },
-        { name: "Kubernetes" },
-        { name: "Grafana" },
-        { name: "Terraform" },
-        { name: "Postman" },
+        {
+          name: "Git/GitHub",
+          icon: (
+            <div className="flex gap-2">
+              <FaGitAlt className="text-orange-500" />
+              <FaGithub className="text-black dark:text-white" />
+            </div>
+          ),
+        },
+        { name: "Docker", icon: <FaDocker className="text-blue-500" /> },
+        { name: "AWS", icon: <FaAws className="text-orange-500" /> },
+        { name: "Linux", icon: <FaLinux className="text-yellow-500" /> },
+        { name: "Shell", icon: <SiShell className="text-green-500" /> },
+        {
+          name: "Kubernetes",
+          icon: <SiKubernetes className="text-blue-600" />,
+        },
+        { name: "Grafana", icon: <SiGrafana className="text-orange-500" /> },
+        {
+          name: "Terraform",
+          icon: <SiTerraform className="text-purple-600" />,
+        },
+        { name: "Postman", icon: <SiPostman className="text-orange-500" /> },
       ],
     },
   ];
@@ -64,9 +134,12 @@ const Skills = () => {
                 {category.skills.map((skill, skillIndex) => (
                   <div key={skillIndex}>
                     <div className="flex justify-between items-center mb-2">
-                      <span className="text-sm font-medium text-secondary-700 dark:text-secondary-300">
-                        {skill.name}
-                      </span>
+                      <div className="flex items-center gap-3">
+                        <div className="text-xl">{skill.icon}</div>
+                        <span className="text-sm font-medium text-secondary-700 dark:text-secondary-300">
+                          {skill.name}
+                        </span>
+                      </div>
                       {/* <span className="text-sm text-primary-600 dark:text-primary-400 font-medium">
                         {skill.level}%
                       </span> */}
