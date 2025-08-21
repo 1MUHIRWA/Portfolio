@@ -1,4 +1,6 @@
 import { useState } from "react";
+import e_ticketing from "../assets/E-Ticketing.png";
+import tap_and_go from "../assets/Tap&Go Web App.png";
 
 const Projects = () => {
   const [activeFilter, setActiveFilter] = useState("all");
@@ -6,18 +8,35 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: "E-Commerce Platform",
+      title: "E-Ticketing App",
       description:
-        "A full-stack e-commerce solution with payment integration, user authentication, and admin dashboard.",
-      image: "https://www.servcorp.co.uk/media/34561/e-commerce-img.jpeg",
+        "An e-ticketing is a digital platform that enables the purchase, and management of tickets electronically",
+      image: e_ticketing,
       category: "fullstack",
-      technologies: ["React", "Node.js", "MongoDB", "Stripe", "AWS"],
-      liveUrl: "https://e-comm-team-brogrammers-fn.vercel.app/",
-      githubUrl: "https://github.com",
-      featured: true,
+      technologies: [
+        "ReactJS",
+        "Redux",
+        "TypeScript",
+        "Node.js",
+        "Postgres",
+        "TypeORM",
+      ],
+      liveUrl: "https://e-ticketing.tapandgoticketing.rw/",
+      featured: false,
     },
     {
       id: 2,
+      title: "Tap&Go App",
+      description:
+        "Application designed to make ticketing easier, with features like user authentication and ticket purchasing.",
+      image: tap_and_go,
+      category: "fullstack",
+      technologies: ["ReactJS", "Redux", "Node.js", "Express", "PostgreSQL"],
+      liveUrl: "https://test-supper-app.tapandgoticketing.rw/",
+      featured: false,
+    },
+    {
+      id: 3,
       title: "Task Management App",
       description:
         "A collaborative task management application with real-time updates and team collaboration features.",
@@ -25,12 +44,11 @@ const Projects = () => {
         "https://www.wimi-teamwork.com/static/medias/logiciels-gestion-des-taches-1280x640-1.png",
       category: "frontend",
       technologies: ["React", "TypeScript", "Firebase", "Tailwind CSS"],
-      liveUrl: "https://example.com",
-      githubUrl: "https://github.com",
+      liveUrl: "",
       featured: true,
     },
     {
-      id: 3,
+      id: 4,
       title: "Weather Dashboard",
       description:
         "A weather application with location-based forecasts and interactive weather maps.",
@@ -39,44 +57,29 @@ const Projects = () => {
       category: "frontend",
       technologies: ["React", "OpenWeather API", "Chart.js", "CSS3"],
       liveUrl: "https://example.com",
-      githubUrl: "https://github.com",
-      featured: false,
-    },
-    {
-      id: 4,
-      title: "REST API Service",
-      description:
-        "A scalable REST API with authentication, rate limiting, and comprehensive documentation.",
-      image:
-        "https://via.placeholder.com/400x250/F59E0B/FFFFFF?text=API+Service",
-      category: "backend",
-      technologies: ["Node.js", "Express", "PostgreSQL", "JWT", "Swagger"],
-      liveUrl: "https://example.com",
-      githubUrl: "https://github.com",
       featured: false,
     },
     {
       id: 5,
-      title: "Portfolio Website",
+      title: "E-Commerce Platform",
       description:
-        "A modern, responsive portfolio website built with React and Tailwind CSS.",
-      image: "https://kalex-portfolio.vercel.app/",
-      category: "frontend",
-      technologies: ["React", "TypeScript", "Tailwind CSS", "Vite"],
-      liveUrl: "https://example.com",
-      githubUrl: "https://github.com",
-      featured: false,
+        "A full-stack e-commerce solution with payment integration, user authentication, and admin dashboard.",
+      image: "https://www.servcorp.co.uk/media/34561/e-commerce-img.jpeg",
+      category: "fullstack",
+      technologies: ["React", "Node.js", "MongoDB", "Stripe", "AWS"],
+      liveUrl: "https://e-comm-team-brogrammers-fn.vercel.app/",
+      featured: true,
     },
     {
       id: 6,
-      title: "Chat Application",
+      title: "Portfolio Website",
       description:
-        "Real-time chat application with user authentication and file sharing capabilities.",
-      image: "https://via.placeholder.com/400x250/06B6D4/FFFFFF?text=Chat+App",
-      category: "fullstack",
-      technologies: ["React", "Socket.io", "Node.js", "MongoDB"],
-      liveUrl: "https://example.com",
-      githubUrl: "https://github.com",
+        "A modern, responsive portfolio website built with React and Tailwind CSS.",
+      image:
+        "https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2022/04/web-developer-portfolio.png",
+      category: "frontend",
+      technologies: ["React", "TypeScript", "Tailwind CSS", "Vite"],
+      liveUrl: "https://kalex-portfolio.vercel.app/",
       featured: false,
     },
   ];
@@ -152,14 +155,6 @@ const Projects = () => {
                       >
                         Live Demo
                       </a>
-                      <a
-                        href={project.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="bg-secondary-800 text-white px-4 py-2 rounded-lg font-medium hover:bg-primary-600 transition-colors duration-200"
-                      >
-                        GitHub
-                      </a>
                     </div>
                   </div>
                 </div>
@@ -194,7 +189,7 @@ const Projects = () => {
         {/* View More Button */}
         <div className="text-center mt-12">
           <a
-            href="https://github.com"
+            href="https://github.com/kagame8732"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-secondary inline-flex items-center space-x-2"
