@@ -153,24 +153,13 @@ const Skills = () => {
                           {skill.name}
                         </span>
                       </div>
-                      {/* <span className="text-sm text-primary-600 dark:text-primary-400 font-medium">
-                        {skill.level}%
-                      </span> */}
                     </div>
-                    {/* <div className="w-full bg-secondary-200 dark:bg-secondary-700 rounded-full h-2">
-                      <div
-                        className="bg-gradient-to-r from-primary-500 to-purple-500 h-2 rounded-full transition-all duration-1000 ease-out"
-                        style={{ width: `${skill.level}%` }}
-                      ></div>
-                    </div> */}
                   </div>
                 ))}
               </div>
             </div>
           ))}
         </div>
-
-        {/* Additional Skills */}
         <div className="mt-16">
           <h3 className="text-2xl font-bold text-center mb-8 text-secondary-900 dark:text-white">
             Other Skills & Interests
@@ -224,8 +213,6 @@ const Skills = () => {
             ))}
           </div>
         </div>
-
-        {/* Learning Section */}
         <div className="mt-16 text-center">
           <div className="card max-w-2xl mx-auto">
             <h3 className="text-xl font-bold text-secondary-900 dark:text-white mb-4">

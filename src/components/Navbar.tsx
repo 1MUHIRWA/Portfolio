@@ -87,8 +87,6 @@ const Navbar = ({ darkMode, setDarkMode }: NavbarProps) => {
           <div className="flex items-center">
             <h1 className="text-2xl font-bold gradient-text">Portfolio</h1>
           </div>
-
-          {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
             {navItems.map((item) => (
               <button
@@ -103,10 +101,7 @@ const Navbar = ({ darkMode, setDarkMode }: NavbarProps) => {
               </button>
             ))}
           </div>
-
-          {/* Dark Mode Toggle & Mobile Menu Button */}
           <div className="flex items-center space-x-4">
-            {/* Dark Mode Toggle */}
             <button
               onClick={() => setDarkMode(!darkMode)}
               className="p-2 rounded-lg bg-secondary-100 dark:bg-secondary-800 hover:bg-secondary-200 dark:hover:bg-secondary-700 transition-colors duration-200"
@@ -134,8 +129,6 @@ const Navbar = ({ darkMode, setDarkMode }: NavbarProps) => {
                 </svg>
               )}
             </button>
-
-            {/* Mobile Menu Button */}
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               className="md:hidden p-2 rounded-lg bg-secondary-100 dark:bg-secondary-800 hover:bg-secondary-200 dark:hover:bg-secondary-700 transition-colors duration-200"
@@ -166,8 +159,6 @@ const Navbar = ({ darkMode, setDarkMode }: NavbarProps) => {
             </button>
           </div>
         </div>
-
-        {/* Mobile Menu */}
         {isMobileMenuOpen && (
           <div className="md:hidden py-4 border-t border-secondary-200 dark:border-secondary-700">
             <div className="flex flex-col space-y-4">
