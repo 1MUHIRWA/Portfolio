@@ -42,6 +42,8 @@ export default {
         "pulse-slow": "pulse 3s ease-in-out infinite",
         wiggle: "wiggle 1s ease-in-out infinite",
         glow: "glow 2s ease-in-out infinite alternate",
+        // New enhanced name reveal animation
+        "hero-pop": "heroPop 900ms cubic-bezier(0.22, 1, 0.36, 1) both",
       },
       keyframes: {
         fadeIn: {
@@ -63,6 +65,23 @@ export default {
         glow: {
           "0%": { boxShadow: "0 0 5px rgba(59, 130, 246, 0.5)" },
           "100%": { boxShadow: "0 0 20px rgba(59, 130, 246, 0.8)" },
+        },
+        // New enhanced name reveal keyframes
+        heroPop: {
+          "0%": {
+            opacity: "0",
+            transform: "translateY(24px) scale(0.98) skewY(3deg)",
+            filter: "blur(2px)",
+          },
+          "60%": {
+            opacity: "1",
+            transform: "translateY(0) scale(1.03) skewY(0deg)",
+            filter: "blur(0)",
+          },
+          "100%": {
+            opacity: "1",
+            transform: "translateY(0) scale(1)",
+          },
         },
       },
     },
