@@ -7,9 +7,13 @@ const ScrollIndicator = () => {
   useEffect(() => {
     const handleScroll = () => {
       const scrollY = window.scrollY;
+      const windowHeight = window.innerHeight;
+      const documentHeight = document.documentElement.scrollHeight;
 
-      // Hide scroll indicator when user scrolls down significantly
-      setIsVisible(scrollY < window.innerHeight * 0.8);
+      // Show scroll indicator when not at the very bottom of the page
+      // Only hide when user is very close to the bottom (within 100px)
+      const isNearBottom = scrollY + windowHeight >= documentHeight - 100;
+      setIsVisible(!isNearBottom);
 
       // Determine current section
       const sections = [
@@ -53,15 +57,15 @@ const ScrollIndicator = () => {
     }
   };
 
-  // Don't show if we're at the very bottom (contact section)
-  if (currentSection === "contact" || !isVisible) return null;
+  // Don't show if we're at the very bottom of the page
+  if (!isVisible) return null;
 
   return (
     <div
-      className="fixed bottom-8 left-1/2 transform -translate-x-1/2 z-40 animate-bounce animate-fade-in"
+      className="fixed bottom-8 left-1/2 transform -translate-x-1/2 z-40 animate-fade-in"
       style={{ animationDelay: "0.5s", animationFillMode: "forwards" }}
     >
-      <div className="relative">
+      <div className="relative animate-bounce-slow">
         <button
           onClick={scrollToNextSection}
           className="group p-3 rounded-full bg-white/10 dark:bg-secondary-800/10 backdrop-blur-sm hover:bg-white/20 dark:hover:bg-secondary-800/20 transition-all duration-300 shadow-lg hover:shadow-xl"

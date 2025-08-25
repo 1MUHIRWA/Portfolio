@@ -8,7 +8,7 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: "E-Ticketing App",
+      title: "Upcountry e-ticketing App",
       description:
         "An e-ticketing is a digital platform that enables the purchase, and management of tickets electronically",
       image: e_ticketing,
@@ -28,7 +28,7 @@ const Projects = () => {
       id: 2,
       title: "Tap&Go App",
       description:
-        "Application designed to make ticketing easier, with features like user authentication and ticket purchasing.",
+        "The Tap and Go Ticketing Web App simplifies public transport by allowing users to manage their cards (registration, top-ups, balance checks), view transactions, report lost cards, and book upcountry tickets. It’s a secure, convenient, and user-friendly platform for travelers",
       image: tap_and_go,
       category: "fullstack",
       technologies: ["ReactJS", "Redux", "Node.js", "Express", "PostgreSQL"],

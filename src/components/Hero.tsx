@@ -6,9 +6,12 @@ const Hero = () => {
   const [displayText, setDisplayText] = useState("");
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
 
+  const fullName = "Alex Kagame";
+  const [displayName, setDisplayName] = useState("");
+  const [isTypingName, setIsTypingName] = useState(false);
+
   const texts = ["Software Engineer", "DevOps Engineer"];
 
-  // Mouse movement effect
   useEffect(() => {
     const handleMouseMove = (e: MouseEvent) => {
       setMousePosition({ x: e.clientX, y: e.clientY });
@@ -17,36 +20,56 @@ const Hero = () => {
     return () => window.removeEventListener("mousemove", handleMouseMove);
   }, []);
 
-  // Text rotation effect
+  const [isDeleting, setIsDeleting] = useState(false);
   useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentText((prev) => (prev + 1) % texts.length);
-    }, 4000);
-    return () => clearInterval(interval);
-  }, [texts.length]);
+    const current = texts[currentText];
 
-  // Typing effect
-  useEffect(() => {
-    const currentTextToType = texts[currentText];
-    setDisplayText("");
-    setIsTyping(true);
+    let timeoutId: number | undefined;
+    const isAtFullLength = displayText.length === current.length;
+    const isAtEmpty = displayText.length === 0;
 
-    let index = 0;
-    const typeInterval = setInterval(() => {
-      if (index < currentTextToType.length) {
-        const newText = currentTextToType.slice(0, index + 1);
-        setDisplayText(newText);
-        index++;
-      } else {
-        setIsTyping(false);
-        clearInterval(typeInterval);
-      }
-    }, 150);
+    setIsTyping(!(isAtFullLength && !isDeleting));
+
+    if (!isDeleting && !isAtFullLength) {
+      timeoutId = window.setTimeout(() => {
+        setDisplayText(current.slice(0, displayText.length + 1));
+      }, 180);
+    } else if (!isDeleting && isAtFullLength) {
+      timeoutId = window.setTimeout(() => {
+        setIsDeleting(true);
+      }, 1200);
+    } else if (isDeleting && !isAtEmpty) {
+      timeoutId = window.setTimeout(() => {
+        setDisplayText(current.slice(0, displayText.length - 1));
+      }, 120);
+    } else if (isDeleting && isAtEmpty) {
+      timeoutId = window.setTimeout(() => {
+        setIsDeleting(false);
+        setCurrentText((prev) => (prev + 1) % texts.length);
+      }, 600);
+    }
 
     return () => {
-      clearInterval(typeInterval);
+      if (timeoutId) window.clearTimeout(timeoutId);
     };
-  }, [currentText, texts]);
+  }, [displayText, isDeleting, currentText, texts]);
+
+  useEffect(() => {
+    setDisplayName("");
+    setIsTypingName(true);
+    let index = 0;
+    const nameInterval = setInterval(() => {
+      if (index < fullName.length) {
+        setDisplayName(fullName.slice(0, index + 1));
+        index++;
+      } else {
+        setIsTypingName(false);
+        clearInterval(nameInterval);
+      }
+    }, 100);
+
+    return () => clearInterval(nameInterval);
+  }, []);
 
   const scrollToContact = () => {
     const element = document.querySelector("#contact");
@@ -67,7 +90,6 @@ const Hero = () => {
       id="home"
       className="min-h-screen flex items-center justify-center relative overflow-hidden"
     >
-      {/* Animated Background Pattern */}
       <div className="absolute inset-0 bg-gradient-to-br from-primary-50 to-purple-50 dark:from-secondary-900 dark:to-secondary-800"></div>
       <div className="absolute inset-0 opacity-30">
         <div
@@ -78,19 +100,13 @@ const Hero = () => {
           }}
         ></div>
       </div>
-
-      {/* Floating Elements */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-20 left-10 w-4 h-4 bg-primary-400 rounded-full animate-bounce opacity-60"></div>
         <div className="absolute top-40 right-20 w-6 h-6 bg-purple-400 rounded-full animate-pulse opacity-40"></div>
         <div className="absolute bottom-40 left-20 w-3 h-3 bg-secondary-400 rounded-full animate-bounce opacity-50"></div>
         <div className="absolute bottom-20 right-10 w-5 h-5 bg-primary-300 rounded-full animate-pulse opacity-30"></div>
-
-        {/* Test Animation - Spinning Element */}
         <div className="absolute top-10 right-10 w-8 h-8 bg-red-500 rounded-full animate-spin opacity-80"></div>
       </div>
-
-      {/* Mouse Follow Effect */}
       <div
         className="absolute w-96 h-96 bg-gradient-to-r from-primary-400/20 to-purple-400/20 rounded-full blur-3xl pointer-events-none transition-all duration-300 ease-out"
         style={{
@@ -101,25 +117,19 @@ const Hero = () => {
 
       <div className="container-custom relative z-10 text-center">
         <div className="max-w-4xl mx-auto">
-          {/* Greeting with staggered animation */}
           <p
             className="text-lg text-primary-600 dark:text-primary-400 font-medium mb-4 animate-fade-in"
             style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}
           >
             Hello, I'm
           </p>
-
-          {/* Name with enhanced animation */}
           <h1
-            className="text-5xl md:text-6xl font-bold mb-6 animate-slide-up"
+            className="text-5xl md:text-6xl font-bold mb-6"
             style={{ animationDelay: "0.3s", animationFillMode: "forwards" }}
           >
-            <span className="gradient-text hover:scale-105 transition-transform duration-300 inline-block">
-              Alex Kagame
-            </span>
+            <span className="gradient-text inline-block">{displayName}</span>
+            {isTypingName && <span className="animate-pulse ml-1">|</span>}
           </h1>
-
-          {/* Enhanced Animated Role with typing effect */}
           <div
             className="h-12 md:h-16 mb-8 flex items-center justify-center animate-fade-in"
             style={{ animationDelay: "0.6s", animationFillMode: "forwards" }}
@@ -127,13 +137,11 @@ const Hero = () => {
             <h2 className="text-2xl md:text-3xl text-secondary-600 dark:text-secondary-400 font-medium">
               I'm a{" "}
               <span className="text-primary-600 dark:text-primary-400 font-semibold relative">
-                {displayText || texts[currentText] || "Full-Stack Developer"}
+                {displayText || texts[currentText]}
                 {isTyping && <span className="animate-pulse ml-1">|</span>}
               </span>
             </h2>
           </div>
-
-          {/* Description with staggered animation */}
           <p
             className="text-lg md:text-xl text-secondary-600 dark:text-secondary-400 mb-8 max-w-2xl mx-auto leading-relaxed animate-fade-in"
             style={{ animationDelay: "0.8s", animationFillMode: "forwards" }}
@@ -142,8 +150,6 @@ const Hero = () => {
             experiences. I enjoy breaking down complex challenges and delivering
             elegant, scalable solutions that add real value
           </p>
-
-          {/* Enhanced CTA Buttons with hover effects */}
           <div
             className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12 animate-fade-in"
             style={{ animationDelay: "1s", animationFillMode: "forwards" }}
@@ -163,8 +169,6 @@ const Hero = () => {
               <div className="absolute inset-0 bg-gradient-to-r from-secondary-300 to-primary-300 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
             </button>
           </div>
-
-          {/* Enhanced Social Links with floating animation */}
           <div
             className="flex justify-center space-x-6 animate-fade-in"
             style={{ animationDelay: "1.2s", animationFillMode: "forwards" }}

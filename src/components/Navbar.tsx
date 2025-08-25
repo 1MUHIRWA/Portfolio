@@ -13,8 +13,6 @@ const Navbar = ({ darkMode, setDarkMode }: NavbarProps) => {
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
-
-      // Update active section based on scroll position
       const sections = [
         "home",
         "about",
@@ -23,7 +21,7 @@ const Navbar = ({ darkMode, setDarkMode }: NavbarProps) => {
         "projects",
         "contact",
       ];
-      const scrollPosition = window.scrollY + 100; // Offset for better detection
+      const scrollPosition = window.scrollY + 100;
 
       for (let i = sections.length - 1; i >= 0; i--) {
         const section = document.getElementById(sections[i]);
