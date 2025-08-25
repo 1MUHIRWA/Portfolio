@@ -10,13 +10,13 @@ const Experience = () => {
         "To Configure ingress controllers (NGINX, Traefik) and TLS termination in Kubernetes clusters to manage external access and improve security posture.",
       ],
       technologies: [
-        "Linux",
-        "Docker",
-        "Shell",
         "Docker",
         "Kubernetes",
+        "Shell",
         "Terraform",
         "Grafana",
+        "Docker",
+        "Linux",
         "AWS",
       ],
     },
@@ -74,12 +74,8 @@ const Experience = () => {
         "Typescript",
         "TailwindCSS",
         " NodeJS",
-        "PostgreSQL",
-        "MongoDB",
         "GitHub",
         "Docker",
-        "SequelizeORM",
-        "QraphQL",
       ],
     },
   ];
@@ -101,7 +97,6 @@ const Experience = () => {
         </div>
 
         <div className="relative">
-          {/* Timeline Line */}
           <div className="absolute left-4 md:left-1/2 transform md:-translate-x-1/2 top-0 bottom-0 w-0.5 bg-secondary-200 dark:bg-secondary-700"></div>
 
           <div className="space-y-12">
@@ -112,10 +107,7 @@ const Experience = () => {
                   index % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
                 }`}
               >
-                {/* Timeline Dot */}
                 <div className="absolute left-4 md:left-1/2 transform md:-translate-x-1/2 w-4 h-4 bg-primary-500 rounded-full border-4 border-white dark:border-secondary-800 z-10"></div>
-
-                {/* Content Card */}
                 <div
                   className={`ml-12 md:ml-0 md:w-5/12 ${
                     index % 2 === 0
@@ -136,8 +128,6 @@ const Experience = () => {
                     <h4 className="text-lg font-semibold text-secondary-700 dark:text-secondary-300 mb-3">
                       {experience.company}
                     </h4>
-
-                    {/* Responsibilities */}
                     <div className="mb-4">
                       <h5 className="text-sm font-semibold text-secondary-700 dark:text-secondary-300 mb-2">
                         Responsibilities:
@@ -158,8 +148,6 @@ const Experience = () => {
                         )}
                       </ul>
                     </div>
-
-                    {/* Technologies */}
                     <div className="flex flex-wrap gap-2">
                       {experience.technologies.map((tech, techIndex) => (
                         <span
@@ -176,8 +164,6 @@ const Experience = () => {
             ))}
           </div>
         </div>
-
-        {/* Education Section */}
         <div className="mt-20">
           <h3 className="text-3xl font-bold text-center mb-12 text-secondary-900 dark:text-white">
             Education

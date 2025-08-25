@@ -115,8 +115,6 @@ const Projects = () => {
             unique challenge and learning experience.
           </p>
         </div>
-
-        {/* Filter Buttons */}
         <div className="flex flex-wrap justify-center gap-4 mb-12">
           {filters.map((filter) => (
             <button
@@ -132,13 +130,10 @@ const Projects = () => {
             </button>
           ))}
         </div>
-
-        {/* Projects Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {filteredProjects.map((project) => (
             <div key={project.id} className="group">
               <div className="card overflow-hidden hover:shadow-2xl transition-all duration-300">
-                {/* Project Image */}
                 <div className="relative overflow-hidden">
                   <img
                     src={project.image}
@@ -150,8 +145,6 @@ const Projects = () => {
                       Featured
                     </div>
                   )}
-
-                  {/* Overlay with links */}
                   <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
                     <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex space-x-4">
                       <a
@@ -165,8 +158,6 @@ const Projects = () => {
                     </div>
                   </div>
                 </div>
-
-                {/* Project Content */}
                 <div className="p-6">
                   <h3 className="text-xl font-bold text-secondary-900 dark:text-white mb-3 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors duration-200">
                     {project.title}
@@ -175,8 +166,6 @@ const Projects = () => {
                   <p className="text-secondary-600 dark:text-secondary-400 mb-4 leading-relaxed">
                     {project.description}
                   </p>
-
-                  {/* Technologies */}
                   <div className="flex flex-wrap gap-2">
                     {project.technologies.map((tech, index) => (
                       <span
@@ -192,8 +181,6 @@ const Projects = () => {
             </div>
           ))}
         </div>
-
-        {/* View More Button */}
         <div className="text-center mt-12">
           <a
             href="https://github.com/kagame8732"

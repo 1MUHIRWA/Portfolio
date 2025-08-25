@@ -9,13 +9,8 @@ const ScrollIndicator = () => {
       const scrollY = window.scrollY;
       const windowHeight = window.innerHeight;
       const documentHeight = document.documentElement.scrollHeight;
-
-      // Show scroll indicator when not at the very bottom of the page
-      // Only hide when user is very close to the bottom (within 100px)
       const isNearBottom = scrollY + windowHeight >= documentHeight - 100;
       setIsVisible(!isNearBottom);
-
-      // Determine current section
       const sections = [
         "home",
         "about",
@@ -57,7 +52,6 @@ const ScrollIndicator = () => {
     }
   };
 
-  // Don't show if we're at the very bottom of the page
   if (!isVisible) return null;
 
   return (

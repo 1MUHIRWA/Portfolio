@@ -6,7 +6,6 @@ const Footer = () => {
       <div className="container-custom">
         <div className="py-12">
           <div className="grid md:grid-cols-3 gap-8">
-            {/* Brand Section */}
             <div className="space-y-4">
               <h3 className="text-2xl font-bold gradient-text">Portfolio</h3>
               <p className="text-secondary-400 leading-relaxed">
@@ -58,8 +57,6 @@ const Footer = () => {
                 </a>
               </div>
             </div>
-
-            {/* Quick Links */}
             <div className="space-y-4">
               <h4 className="text-lg font-semibold text-white">Quick Links</h4>
               <ul className="space-y-2">
@@ -113,8 +110,6 @@ const Footer = () => {
                 </li>
               </ul>
             </div>
-
-            {/* Contact Info */}
             <div className="space-y-4">
               <h4 className="text-lg font-semibold text-white">Contact Info</h4>
               <div className="space-y-3">
@@ -183,8 +178,6 @@ const Footer = () => {
             </div>
           </div>
         </div>
-
-        {/* Bottom Bar */}
         <div className="border-t border-secondary-800 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-secondary-400 text-sm">

@@ -22,19 +22,9 @@ const Contact = () => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-
-    // Simulate form submission
     await new Promise((resolve) => setTimeout(resolve, 1000));
-
-    // Here you would typically send the form data to your backend
-    // console.log("Form submitted:", formData);
-
-    // Reset form
     setFormData({ name: "", email: "", subject: "", message: "" });
     setIsSubmitting(false);
-
-    // Show success message (you could add a toast notification here)
-    // alert("Thank you for your message! I will get back to you soon.");
   };
 
   const contactInfo = [
@@ -143,7 +133,6 @@ const Contact = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12">
-          {/* Contact Information */}
           <div className="space-y-8">
             <div>
               <h3 className="text-2xl font-bold text-secondary-900 dark:text-white mb-6">
@@ -155,8 +144,6 @@ const Contact = () => {
                 thinking, I'd love to hear about it.
               </p>
             </div>
-
-            {/* Contact Details */}
             <div className="space-y-6">
               {contactInfo.map((info, index) => (
                 <div key={index} className="flex items-center space-x-4">
@@ -183,8 +170,6 @@ const Contact = () => {
                 </div>
               ))}
             </div>
-
-            {/* Social Links */}
             <div>
               <h4 className="text-lg font-semibold text-secondary-900 dark:text-white mb-4">
                 Follow Me
@@ -235,8 +220,6 @@ const Contact = () => {
               </div>
             </div>
           </div>
-
-          {/* Contact Form */}
           <div className="card">
             <h3 className="text-2xl font-bold text-secondary-900 dark:text-white mb-6">
               Send Message
