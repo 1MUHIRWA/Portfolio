@@ -73,7 +73,6 @@ const Experience = () => {
         "Redux",
         "Typescript",
         "TailwindCSS",
-        " NodeJS",
         "GitHub",
         "Docker",
       ],
